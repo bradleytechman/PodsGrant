@@ -105,6 +105,9 @@ static const struct product_id_map_entry product_id_map_preset[] = {
 	{8221, 8203, 0, 16},
 	{8211, 8207, 0, 255},
 	{8214, 8209, 0, 255},
+	{8223, 8202, 0, 17}, // AirPods Max (USB-C) -> AirPods Max (Lightning)
+	{8237, 8202, 0, 17}, // AirPods Max 2 -> AirPods Max (Lightning)
+	{8237, 8223, 18, 255}, // AirPods Max 2 again; iOS 18+ knows USB-C Max, so spoof as that instead of Lightning
 	{0, 0, 0, 0}
 };
 
